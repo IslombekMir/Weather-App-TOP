@@ -1,0 +1,18 @@
+@font-face {
+    font-family: 'Atkinson Hyperlegible Mono';
+    src: url('AtkinsonHyperlegibleMono-ExtraLightItalic.woff2') format('woff2'),
+        url('AtkinsonHyperlegibleMono-ExtraLightItalic.woff') format('woff');
+    font-weight: 200;
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Atkinson Hyperlegible Mono';
+    src: url('AtkinsonHyperlegibleMono-ExtraLight.woff2') format('woff2'),
+        url('AtkinsonHyperlegibleMono-ExtraLight.woff') format('woff');
+    font-weight: 200;
+    font-style: normal;
+    font-display: swap;
+}
+
